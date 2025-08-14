@@ -1,0 +1,35 @@
+.my-announcement-bar {
+    position: sticky;       /* Switch to 'fixed' if your theme header overlaps */
+    top: 0;
+    width: 100%;
+    z-index: 10000;
+  }
+  
+  .my-announcement-bar__inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 16px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  
+  .my-announcement-bar__message {
+    text-decoration: none;
+  }
+  
+  .my-announcement-bar__close {
+    border: 0;
+    background: transparent;
+    font-size: 20px;
+    line-height: 1;
+    margin-left: 8px;
+    cursor: pointer;
+    vertical-align: middle;
+  }
+  
+  /* Optional: if you changed to fixed, push content down using the CSS var set in JS */
+  body {
+    padding-top: var(--my-announcement-height, 0px);
+  }
+  
